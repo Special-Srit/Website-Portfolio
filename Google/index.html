@@ -1,11 +1,75 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Google</title>
 </head>
+<style>
+    body {
+        justify-content: center;
+        align-items: center;
+    }
+
+    div {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #logo {
+        padding-top: 20%;
+        padding-bottom: 5%;
+    }
+
+    .inputContainer {
+        width: 40%;
+        height: 45px;
+        border: 1px solid #dadce0;
+        margin: auto;
+        border-radius: 25px;
+        box-shadow: 0px 0px 1px rgba(0, 0, 0, 0.2);
+    }
+
+    .inputContainer:hover {
+        box-shadow: 0px 4px 16px rgba(0, 0, 0, 0.2);
+    }
+
+    #search {
+        border: 0px;
+        width: 80%;
+        height: 25px;
+    }
+
+    #search:focus {
+        outline: none;
+        border: none;
+    }
+</style>
+
 <body>
-    heh
+    <header>
+
+    </header>
+    <!-- Srit will only adjust here -->
+    <main>
+        <div class="logo">
+            <a href="">
+                <img src="img/google_logo.svg" alt="google_svg" id="logo">
+            </a>
+        </div>
+        <div class="inputContainer">
+            <a href="">
+                <img src="img/Plus.svg" alt="">
+            </a>
+            <input type="text" name="search" id="search" placeholder="Search in Google or type url">
+        </div>
+    </main>
+
+    <footer>
+
+    </footer>
 </body>
+
 </html>
